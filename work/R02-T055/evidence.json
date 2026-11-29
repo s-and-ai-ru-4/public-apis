@@ -1,0 +1,83 @@
+[
+  {
+    "name": "5DollarFootball",
+    "field": "auth",
+    "source_url": "https://5dollarfootballapi.com/",
+    "observed": "Docs example: Authorization: Bearer fb_live_your_key; 401 JSON requires Authorization: Bearer header",
+    "proposed": "apiKey",
+    "status": "confirmed",
+    "checked": "2026-11-30"
+  },
+  {
+    "name": "5DollarFootball",
+    "field": "https",
+    "source_url": "https://5dollarfootballapi.com/",
+    "observed": "Docs and API base URL https://api.5dollarfootballapi.com/v1/ are served over HTTPS",
+    "proposed": "Yes",
+    "status": "confirmed",
+    "checked": "2026-11-30"
+  },
+  {
+    "name": "5DollarFootball",
+    "field": "cors",
+    "source_url": "https://api.5dollarfootballapi.com/v1/fixtures?status=live",
+    "observed": "Response header includes access-control-allow-origin: *",
+    "proposed": "Yes",
+    "status": "confirmed",
+    "checked": "2026-11-30"
+  },
+  {
+    "name": "AcesAPI",
+    "field": "auth",
+    "source_url": "https://acesapi.com/docs",
+    "observed": "Docs specify x-api-key header (or Authorization: Bearer) with free-tier API key",
+    "proposed": "apiKey",
+    "status": "confirmed",
+    "checked": "2026-11-30"
+  },
+  {
+    "name": "AcesAPI",
+    "field": "https",
+    "source_url": "https://acesapi.com/docs",
+    "observed": "Docs and endpoint https://mcp.acesapi.com/v1/ are served over HTTPS",
+    "proposed": "Yes",
+    "status": "confirmed",
+    "checked": "2026-11-30"
+  },
+  {
+    "name": "AcesAPI",
+    "field": "cors",
+    "source_url": "https://acesapi.com/docs",
+    "observed": "Both docs and https://mcp.acesapi.com/v1/list_tournaments return access-control-allow-origin: *",
+    "proposed": "Yes",
+    "status": "confirmed",
+    "checked": "2026-11-30"
+  },
+  {
+    "name": "API-FOOTBALL",
+    "field": "auth",
+    "source_url": "https://www.api-football.com/documentation-v3",
+    "observed": "Endpoint https://v3.football.api-sports.io/status returns 'Missing application key, Check our documentation on how to add your API key in headers.' (x-apisports-key)",
+    "proposed": "apiKey",
+    "status": "confirmed",
+    "checked": "2026-11-30"
+  },
+  {
+    "name": "API-FOOTBALL",
+    "field": "https",
+    "source_url": "https://www.api-football.com/documentation-v3",
+    "observed": "Documentation and API endpoint https://v3.football.api-sports.io/status are served over HTTPS",
+    "proposed": "Yes",
+    "status": "confirmed",
+    "checked": "2026-11-30"
+  },
+  {
+    "name": "API-FOOTBALL",
+    "field": "cors",
+    "source_url": "https://v3.football.api-sports.io/status",
+    "observed": "OPTIONS preflight returns HTTP/2 204 with access-control-allow-origin: * and x-apisports-key allowed",
+    "proposed": "Yes",
+    "status": "confirmed",
+    "checked": "2026-11-30"
+  }
+]

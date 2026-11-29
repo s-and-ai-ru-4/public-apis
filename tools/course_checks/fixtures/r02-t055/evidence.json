@@ -1,0 +1,50 @@
+[
+  {
+    "name": "Good Sport",
+    "field": "auth",
+    "source_url": "https://example.org/good-sport/docs",
+    "observed": "Docs: pass Authorization: Bearer <key>",
+    "proposed": "apiKey",
+    "status": "confirmed"
+  },
+  {
+    "name": "Good Sport",
+    "field": "https",
+    "source_url": "https://example.org/good-sport/pricing",
+    "observed": "Docs say HTTPS on paid plan; pricing page says HTTPS on free tier",
+    "proposed": "No",
+    "status": "conflicting"
+  },
+  {
+    "name": "Good Sport",
+    "field": "url",
+    "source_url": "https://example.org/good-sport",
+    "observed": "request failed: timeout after 10s",
+    "proposed": "",
+    "status": "confirmed"
+  },
+  {
+    "name": "Good Sport",
+    "field": "cors",
+    "source_url": "",
+    "observed": "Access-Control-Allow-Origin: *",
+    "proposed": "Yes",
+    "status": "confirmed"
+  },
+  {
+    "name": "Outdated Entry",
+    "field": "https",
+    "source_url": "https://new.example.org/sports/docs",
+    "observed": "Official API documentation and endpoints now require https://",
+    "proposed": "Yes",
+    "status": "confirmed"
+  },
+  {
+    "name": "Outdated Entry",
+    "field": "cors",
+    "source_url": "https://new.example.org/sports/docs",
+    "observed": "CORS enabled on some routes",
+    "proposed": "Sometimes",
+    "status": "confirmed"
+  }
+]

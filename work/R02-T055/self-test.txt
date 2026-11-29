@@ -1,0 +1,14 @@
+PASS  complete entry passes required-field check
+PASS  entry with missing column fails
+PASS  entry with empty Auth cell fails
+PASS  entry with invalid HTTPS value fails
+PASS  overall check fails when a required field is missing
+PASS  real change records source URL, observed value, and proposed value
+PASS  matching value produces no change
+PASS  conflicting evidence produces no change
+PASS  failed request is not treated as evidence
+PASS  evidence missing source_url is rejected
+PASS  invalid proposed value is rejected
+PASS  real README: selected Sports & Fitness entries have all required fields
+
+12/12 checks passed
