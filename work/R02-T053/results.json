@@ -1,0 +1,91 @@
+{
+  "task": "R02-T053",
+  "tool_versions": {
+    "python": "3.15.2",
+    "git": "git version 2.56.0",
+    "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O"
+  },
+  "expected": {
+    "selected_entries_status": "KEEP",
+    "fixture_moves": 1,
+    "fixture_heading_problems": 3,
+    "fixture_duplicate_entries": 1
+  },
+  "actual": {
+    "pinned_selected": [
+      {
+        "line": 2040,
+        "name": "Numlookup",
+        "url": "https://numlookupapi.com",
+        "description": "Phone number validation and carrier lookup API with global coverage",
+        "subject_terms": [
+          "phone",
+          "number",
+          "carrier"
+        ],
+        "status": "KEEP"
+      },
+      {
+        "line": 2041,
+        "name": "Numverify",
+        "url": "https://numverify.com?utm_source=Github&utm_medium=Referral&utm_campaign=Public-apis-repo-Best-sellers",
+        "description": "Phone number validation",
+        "subject_terms": [
+          "phone",
+          "number"
+        ],
+        "status": "KEEP"
+      },
+      {
+        "line": 2042,
+        "name": "Cloudmersive Validate",
+        "url": "https://cloudmersive.com/phone-number-validation-API",
+        "description": "Validate international phone numbers",
+        "subject_terms": [
+          "phone",
+          "numbers"
+        ],
+        "status": "KEEP"
+      }
+    ],
+    "head_selected": [
+      {
+        "line": 2267,
+        "name": "Numlookup",
+        "url": "https://numlookupapi.com",
+        "description": "Phone number validation and carrier lookup API with global coverage",
+        "subject_terms": [
+          "phone",
+          "number",
+          "carrier"
+        ],
+        "status": "KEEP"
+      },
+      {
+        "line": 2268,
+        "name": "Numverify",
+        "url": "https://numverify.com?utm_source=Github&utm_medium=Referral&utm_campaign=Public-apis-repo-Best-sellers",
+        "description": "Phone number validation",
+        "subject_terms": [
+          "phone",
+          "number"
+        ],
+        "status": "KEEP"
+      },
+      {
+        "line": 2269,
+        "name": "Cloudmersive Validate",
+        "url": "https://cloudmersive.com/phone-number-validation-API",
+        "description": "Validate international phone numbers",
+        "subject_terms": [
+          "phone",
+          "numbers"
+        ],
+        "status": "KEEP"
+      }
+    ],
+    "fixture_moves": 1,
+    "fixture_heading_problems": 3,
+    "fixture_duplicate_entries": 1
+  }
+}
