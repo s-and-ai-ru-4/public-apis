@@ -1,0 +1,67 @@
+{
+  "task": "R02-T052",
+  "tool_versions": {
+    "python": "3.15.2",
+    "git": "git version 2.56.0",
+    "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O"
+  },
+  "expected": {
+    "fixture_exact_duplicate_groups": 1,
+    "fixture_normalized_duplicate_groups": 2,
+    "fixture_distinct_variants_not_merged": 2,
+    "fixture_proposed_deletions": 1,
+    "selected_entries_status": "UNIQUE"
+  },
+  "actual": {
+    "fixture_exact_duplicate_groups": 1,
+    "fixture_normalized_duplicate_groups": 2,
+    "fixture_distinct_variants_not_merged": 2,
+    "fixture_proposed_deletions": 1,
+    "pinned_selected": [
+      {
+        "name": "AbuseIPDB",
+        "line": 244,
+        "url": "https://docs.abuseipdb.com/",
+        "normalized_url": "https://docs.abuseipdb.com/",
+        "status": "UNIQUE"
+      },
+      {
+        "name": "AlienVault Open Threat Exchange (OTX)",
+        "line": 245,
+        "url": "https://otx.alienvault.com/api",
+        "normalized_url": "https://otx.alienvault.com/api",
+        "status": "UNIQUE"
+      },
+      {
+        "name": "CAPEsandbox",
+        "line": 246,
+        "url": "https://capev2.readthedocs.io/en/latest/usage/api.html",
+        "normalized_url": "https://capev2.readthedocs.io/en/latest/usage/api.html",
+        "status": "UNIQUE"
+      }
+    ],
+    "head_selected": [
+      {
+        "name": "AbuseIPDB",
+        "line": 276,
+        "url": "https://docs.abuseipdb.com/",
+        "normalized_url": "https://docs.abuseipdb.com/",
+        "status": "UNIQUE"
+      },
+      {
+        "name": "AlienVault Open Threat Exchange (OTX)",
+        "line": 277,
+        "url": "https://otx.alienvault.com/api",
+        "normalized_url": "https://otx.alienvault.com/api",
+        "status": "UNIQUE"
+      },
+      {
+        "name": "CAPEsandbox",
+        "line": 279,
+        "url": "https://capev2.readthedocs.io/en/latest/usage/api.html",
+        "normalized_url": "https://capev2.readthedocs.io/en/latest/usage/api.html",
+        "status": "UNIQUE"
+      }
+    ]
+  }
+}

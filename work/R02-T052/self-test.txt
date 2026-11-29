@@ -1,0 +1,9 @@
+PASS  exact duplicate URL is detected with line numbers
+PASS  conservative normalization groups case/port/trailing-slash equivalents
+PASS  reviewed duplicate pair proposes deletion with rationale and source_url
+PASS  unreviewed duplicate pair stays REVIEW_PAIR and is not proposed for deletion
+PASS  distinct query parameters (?mode=hash vs ?mode=url) are NOT merged
+PASS  distinct meaningful fragments (#v1-auth vs #v2-scan) are NOT merged
+PASS  real README: selected Anti-Malware entries are present and UNIQUE
+
+7/7 checks passed
