@@ -1,0 +1,12 @@
+{
+  "https://fx.test/ok": {"*": {"status": 200}},
+  "https://fx.test/old": {"*": {"status": 301, "location": "https://fx.test/new-docs"}},
+  "https://fx.test/new-docs": {"*": {"status": 200}},
+  "https://fx.test/temp": {"*": {"status": 302, "location": "https://fx.test/ok"}},
+  "https://fx.test/loop-1": {"*": {"status": 302, "location": "https://fx.test/loop-2"}},
+  "https://fx.test/loop-2": {"*": {"status": 302, "location": "https://fx.test/loop-1"}},
+  "https://fx.test/gated": {"*": {"status": 302, "location": "https://fx.test/login"}},
+  "https://fx.test/login": {"*": {"status": 200}},
+  "https://fx.test/timeout": {"*": "TIMEOUT"},
+  "https://fx.test/head404": {"HEAD": {"status": 404}, "GET": {"status": 200}}
+}
