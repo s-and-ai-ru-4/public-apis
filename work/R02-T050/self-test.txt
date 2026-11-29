@@ -1,0 +1,18 @@
+PASS  fixture 200 -> DIRECT_OK
+PASS  fixture 301 -> 200 -> MOVED_PERMANENTLY with final_url and observed_date
+PASS  fixture 302 -> 200 -> MOVED_TEMPORARILY
+PASS  fixture redirect-loop -> REDIRECT_LOOP
+PASS  fixture login redirect -> LOGIN_WALL
+PASS  fixture timeout -> TRANSIENT_FAILURE
+PASS  fixture HEAD 404 -> GET 200 -> DIRECT_OK
+PASS  no fixture failure recommends removal
+PASS  loopback /ok -> DIRECT_OK
+PASS  loopback 301->200 -> MOVED_PERMANENTLY
+PASS  loopback 302->200 -> MOVED_TEMPORARILY
+PASS  loopback loop -> REDIRECT_LOOP
+PASS  loopback /to-login -> LOGIN_WALL
+PASS  loopback /slow -> TRANSIENT_FAILURE
+PASS  loopback HEAD 404 -> GET 200 -> DIRECT_OK
+PASS  real README: selected Anti-Malware entries present
+
+16/16 checks passed

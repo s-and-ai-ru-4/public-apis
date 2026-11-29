@@ -1,0 +1,79 @@
+{
+  "task": "R02-T050",
+  "tool_versions": {
+    "python": "3.15.2",
+    "git": "git version 2.56.0",
+    "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O"
+  },
+  "expected": {
+    "self_test_passed": 16,
+    "max_hops": 5
+  },
+  "actual": {
+    "live_redirects": [
+      {
+        "start_url": "https://docs.abuseipdb.com/",
+        "final_url": "https://docs.abuseipdb.com/",
+        "label": "DIRECT_OK",
+        "hops": 0,
+        "observed_date": "2026-11-29",
+        "chain": [
+          {
+            "hop": 0,
+            "method": "HEAD",
+            "url": "https://docs.abuseipdb.com/",
+            "status": 200,
+            "location": null
+          }
+        ],
+        "recommendation": "KEEP - direct 2xx response",
+        "name": "AbuseIPDB",
+        "line": 276
+      },
+      {
+        "start_url": "https://otx.alienvault.com/api",
+        "final_url": "https://otx.alienvault.com/api",
+        "label": "DIRECT_OK",
+        "hops": 0,
+        "observed_date": "2026-11-29",
+        "chain": [
+          {
+            "hop": 0,
+            "method": "HEAD",
+            "url": "https://otx.alienvault.com/api",
+            "status": 404
+          },
+          {
+            "hop": 0,
+            "method": "GET",
+            "url": "https://otx.alienvault.com/api",
+            "status": 200,
+            "location": null
+          }
+        ],
+        "recommendation": "KEEP - direct 2xx response",
+        "name": "AlienVault Open Threat Exchange (OTX)",
+        "line": 277
+      },
+      {
+        "start_url": "https://capev2.readthedocs.io/en/latest/usage/api.html",
+        "final_url": "https://capev2.readthedocs.io/en/latest/usage/api.html",
+        "label": "DIRECT_OK",
+        "hops": 0,
+        "observed_date": "2026-11-29",
+        "chain": [
+          {
+            "hop": 0,
+            "method": "HEAD",
+            "url": "https://capev2.readthedocs.io/en/latest/usage/api.html",
+            "status": 200,
+            "location": null
+          }
+        ],
+        "recommendation": "KEEP - direct 2xx response",
+        "name": "CAPEsandbox",
+        "line": 279
+      }
+    ]
+  }
+}

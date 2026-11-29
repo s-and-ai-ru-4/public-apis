@@ -1,0 +1,3 @@
+L244  AbuseIPDB  https://docs.abuseipdb.com/
+L245  AlienVault Open Threat Exchange (OTX)  https://otx.alienvault.com/api
+L246  CAPEsandbox  https://capev2.readthedocs.io/en/latest/usage/api.html
