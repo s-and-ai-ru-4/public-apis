@@ -1,0 +1,19 @@
+PASS  deliberately misplaced Weather fixture is moved with evidence
+PASS  proposed move cites resource's actual subject and source URL
+PASS  valid Phone entry preserved: Numlookup
+PASS  valid Phone entry preserved: Numverify
+PASS  valid Phone entry preserved: Cloudmersive Validate
+PASS  valid Phone entry preserved: AreaCodeCheck
+PASS  valid Phone entry preserved: Veriphone
+PASS  off-topic entry without decision is REVIEW, not MOVE
+PASS  Phone entry mentioning 'weather' SMS alerts is not reclassified by keyword
+PASS  decision without source URL is rejected
+PASS  repeated '### Phone' heading is flagged
+PASS  heading missing from Index is flagged
+PASS  Index item without heading is flagged
+PASS  no false heading problem for Weather
+PASS  entry listed twice is reported
+PASS  no result removes a link
+PASS  real README: selected Phone entries are KEEP
+
+17/17 checks passed
