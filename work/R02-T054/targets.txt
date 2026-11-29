@@ -1,0 +1,3 @@
+L268  3DTexel  https://3dtexel.com/developers/#public-api
+L269  Améthyste  https://api.amethyste.moe/
+L270  Art Institute of Chicago  https://api.artic.edu/docs/

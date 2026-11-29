@@ -1,0 +1,12 @@
+[
+  {
+    "name": "Unconfirmed Missing",
+    "confirmed_missing": false,
+    "evidence": "Single 404 observed; not yet verified in browser."
+  },
+  {
+    "name": "Confirmed Missing",
+    "confirmed_missing": true,
+    "evidence": "Maintainer archived repository and posted official shutdown notice."
+  }
+]
