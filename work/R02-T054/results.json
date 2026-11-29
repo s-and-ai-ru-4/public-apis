@@ -1,0 +1,70 @@
+{
+  "task": "R02-T054",
+  "tool_versions": {
+    "python": "3.15.2",
+    "git": "git version 2.56.0",
+    "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O"
+  },
+  "expected": {
+    "self_test_passed": 25,
+    "distinct_labels_200_404_429_timeout": [
+      "OK",
+      "NOT_FOUND",
+      "RATE_LIMITED",
+      "TIMEOUT"
+    ],
+    "head_405_get_fallback": true
+  },
+  "actual": {
+    "live_probe": [
+      {
+        "url": "https://3dtexel.com/developers/#public-api",
+        "label": "OK",
+        "status": 200,
+        "attempts": [
+          {
+            "method": "HEAD",
+            "status": 200
+          }
+        ],
+        "get_fallback": false,
+        "name": "3DTexel",
+        "line": 301,
+        "checked": "2026-11-29T22:08:41Z",
+        "recommendation": "KEEP"
+      },
+      {
+        "url": "https://api.amethyste.moe/",
+        "label": "TIMEOUT",
+        "attempts": [
+          {
+            "method": "HEAD",
+            "error": "URLError: <urlopen error _ssl.c:1129: The handshake operation timed out>",
+            "label": "TIMEOUT"
+          }
+        ],
+        "get_fallback": false,
+        "name": "Am\u00e9thyste",
+        "line": 302,
+        "checked": "2026-11-29T22:08:49Z",
+        "recommendation": "KEEP - timed out; retry later"
+      },
+      {
+        "url": "https://api.artic.edu/docs/",
+        "label": "FORBIDDEN",
+        "status": 403,
+        "attempts": [
+          {
+            "method": "HEAD",
+            "status": 403
+          }
+        ],
+        "get_fallback": false,
+        "name": "Art Institute of Chicago",
+        "line": 303,
+        "checked": "2026-11-29T22:08:49Z",
+        "recommendation": "KEEP - access refused (403, often bot protection); verify in browser"
+      }
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+PASS  200 -> OK
+PASS  404 -> NOT_FOUND
+PASS  429 -> RATE_LIMITED
+PASS  HEAD 405 / GET 200 -> OK via GET fallback
+PASS  timeout -> TIMEOUT
+PASS  DNS failure -> DNS_FAILURE
+PASS  403 -> FORBIDDEN
+PASS  503 -> SERVER_ERROR
+PASS  connection refused -> CONNECTION_ERROR
+PASS  200, 404, 429, and timeout fixtures produce distinct labels
+PASS  HEAD-405/GET-200 records both HEAD 405 and GET 200 attempts
+PASS  loopback /ok -> OK
+PASS  loopback /missing -> NOT_FOUND
+PASS  loopback /gone -> NOT_FOUND
+PASS  loopback /limited -> RATE_LIMITED
+PASS  loopback /nohead -> OK
+PASS  loopback /slow -> TIMEOUT
+PASS  loopback /forbidden -> FORBIDDEN
+PASS  loopback /broken -> SERVER_ERROR
+PASS  loopback HEAD 405 used GET fallback
+PASS  automated 404 alone recommends KEEP
+PASS  every automated failure label recommends KEEP
+PASS  unconfirmed manual entry recommends KEEP
+PASS  manually confirmed missing resource with evidence recommends REMOVE
+PASS  real README: selected Art & Design entries present
+
+25/25 checks passed

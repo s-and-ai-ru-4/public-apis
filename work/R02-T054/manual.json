@@ -1,0 +1,23 @@
+[
+  {
+    "name": "3DTexel",
+    "confirmed_missing": false,
+    "evidence": "",
+    "notes": ["HEAD returned 200 OK on 2026-11-30."],
+    "checked": "2026-11-30"
+  },
+  {
+    "name": "Améthyste",
+    "confirmed_missing": false,
+    "evidence": "",
+    "notes": ["DNS resolves to 185.163.124.226, but TLS handshake timed out on 2026-11-30. Single automated timeout is not grounds for removal."],
+    "checked": "2026-11-30"
+  },
+  {
+    "name": "Art Institute of Chicago",
+    "confirmed_missing": false,
+    "evidence": "",
+    "notes": ["Returned HTTP 403 (Cloudflare challenge on automated User-Agent); official Art Institute of Chicago API docs remain live. Classified FORBIDDEN -> KEEP."],
+    "checked": "2026-11-30"
+  }
+]
