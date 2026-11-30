@@ -1,0 +1,106 @@
+{
+  "6": {
+    "case": "valid: selected entry 1",
+    "outcome": "VALID",
+    "name": "Auto Body Shop Directory"
+  },
+  "7": {
+    "case": "valid: selected entry 2",
+    "outcome": "VALID",
+    "name": "Bike Reliability"
+  },
+  "8": {
+    "case": "valid: selected entry 3 (parentheses in description)",
+    "outcome": "VALID",
+    "url": "https://boltpatternhq.com/mcp/"
+  },
+  "9": {
+    "case": "valid: non-ASCII description",
+    "outcome": "VALID"
+  },
+  "10": {
+    "case": "unusual URL: hash-bang fragment",
+    "outcome": "VALID",
+    "url": "http://developer.kbb.com/#!/data/1-Default"
+  },
+  "11": {
+    "case": "unusual URL: balanced parentheses",
+    "outcome": "VALID",
+    "url": "https://en.wikipedia.org/wiki/Bolt_circle_(wheel)"
+  },
+  "12": {
+    "case": "unusual URL: query string and &",
+    "outcome": "VALID",
+    "url": "https://example.org/api?make=VW&model=Golf&utm_source=Github"
+  },
+  "13": {
+    "case": "unusual URL: percent-encoding",
+    "outcome": "VALID",
+    "url": "https://example.org/fahrzeug/%C3%BCbersicht"
+  },
+  "14": {
+    "case": "unusual URL: non-ASCII host",
+    "outcome": "VALID",
+    "url": "https://車.example.jp/api"
+  },
+  "15": {
+    "case": "unusual URL: raw pipe",
+    "outcome": "INVALID",
+    "error": "unescaped '|' in URL"
+  },
+  "16": {
+    "case": "unusual URL: space",
+    "outcome": "INVALID",
+    "error": "title must be a single Markdown link"
+  },
+  "17": {
+    "case": "malformed: missing scheme",
+    "outcome": "INVALID",
+    "error": "title must be a single Markdown link"
+  },
+  "18": {
+    "case": "malformed: title not a link",
+    "outcome": "INVALID",
+    "error": "title must be a single Markdown link"
+  },
+  "19": {
+    "case": "malformed: 4 columns",
+    "outcome": "INVALID",
+    "error": "expected 5 columns, found 4"
+  },
+  "20": {
+    "case": "malformed: 6 columns",
+    "outcome": "INVALID",
+    "error": "expected 5 columns, found 6"
+  },
+  "21": {
+    "case": "malformed: missing closing pipe",
+    "outcome": "INVALID",
+    "error": "row does not end with '|'"
+  },
+  "22": {
+    "case": "malformed: invalid Auth value",
+    "outcome": "INVALID",
+    "error": "Auth 'ApiKey' is not one of"
+  },
+  "23": {
+    "case": "malformed: Auth missing backticks",
+    "outcome": "INVALID",
+    "error": "must be wrapped in backticks"
+  },
+  "24": {
+    "case": "malformed: invalid CORS value",
+    "outcome": "INVALID",
+    "error": "CORS 'Maybe'"
+  },
+  "25": {
+    "case": "malformed: padding",
+    "outcome": "INVALID",
+    "error": "padded with exactly one space"
+  },
+  "26": {
+    "case": "malformed: description over 100 characters",
+    "outcome": "INVALID",
+    "error": "max 100"
+  }
+}
