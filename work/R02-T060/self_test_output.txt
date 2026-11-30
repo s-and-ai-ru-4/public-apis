@@ -1,0 +1,2 @@
+PASS: Offline self-tests succeeded (exact source lines, observed facts vs recommendations separated, deterministic output).
+Exit code: 0
