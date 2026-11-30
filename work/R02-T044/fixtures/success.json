@@ -1,0 +1,1 @@
+{"cases":[{"name":"all required fields present","line":"| [Coinlayer](https://coinlayer.com/docs) | Crypto rates | `apiKey` | Yes | Yes |","expected_valid":true},{"name":"all selected values accepted","line":"| [0x](https://docs.0x.org/) | Token swap API | `apiKey` | Yes | Yes |","expected_valid":true}]}

@@ -1,0 +1,1 @@
+{"cases":[{"name":"missing required CORS value","line":"| [1inch](https://business.1inch.com/portal/documentation) | DEX API | `apiKey` | Yes |  |","expected_valid":false}]}

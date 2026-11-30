@@ -1,0 +1,4 @@
+Checked line 562: Coinlayer | Auth=apiKey | HTTPS=Yes | CORS=Yes
+Checked line 563: 0x | Auth=apiKey | HTTPS=Yes | CORS=Yes
+Checked line 564: 1inch | Auth=apiKey | HTTPS=Yes | CORS=Yes
+All assigned entries have the required metadata fields.
