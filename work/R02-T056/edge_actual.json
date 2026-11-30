@@ -1,0 +1,46 @@
+{
+  "source": "tools/course_checks/fixtures/r02-t056/edge_and_malformed.md",
+  "selected_entries": [
+    "Marketstack",
+    "Aletheia",
+    "Alpaca"
+  ],
+  "total_parsed": 3,
+  "invalid_count": 2,
+  "entries": [
+    {
+      "line_number": 5,
+      "name": "QueryEdge",
+      "url": "https://example.com/v1/quote?symbol=INFY.NS&range=1y&lang=en-IN#top",
+      "description": "Query and fragment URL",
+      "auth": "`apiKey`",
+      "https": "Yes",
+      "cors": "Yes",
+      "errors": []
+    },
+    {
+      "line_number": 6,
+      "name": "",
+      "url": "",
+      "description": "",
+      "auth": "",
+      "https": "",
+      "cors": "",
+      "errors": [
+        "malformed markdown table row"
+      ]
+    },
+    {
+      "line_number": 7,
+      "name": "BadScheme",
+      "url": "ftp://example.com/data",
+      "description": "Non-http scheme",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Unknown",
+      "errors": [
+        "url must use http or https scheme"
+      ]
+    }
+  ]
+}

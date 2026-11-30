@@ -1,0 +1,10 @@
+=== TOOL VERSIONS ===
+Python 3.9.6
+git version 2.54.0 (Apple Git-157)
+=== SELF-TEST OUTPUT ===
+SELF-TEST PASSED
+=== EXPECTED VS ACTUAL (VALID FIXTURE) ===
+Expected: 3 valid rows, exit 0
+Actual exit: 0
+=== EXPECTED VS ACTUAL (EDGE/MALFORMED FIXTURE) ===
+Expected: 1 valid row (line 5), 2 invalid rows (lines 6-7), exit 1
