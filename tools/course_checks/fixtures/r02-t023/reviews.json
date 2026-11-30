@@ -1,0 +1,16 @@
+[
+  {
+    "keep_name": "Quotes Primary",
+    "delete_name": "Quotes Mirror",
+    "confirmed_duplicate": true,
+    "source_url": "https://example.org/quotes",
+    "rationale": "Manually verified both rows point to the identical quotes documentation page."
+  },
+  {
+    "keep_name": "Docs A",
+    "delete_name": "Docs B",
+    "confirmed_duplicate": false,
+    "source_url": "https://docs.example.org/api",
+    "rationale": "Pending manual review."
+  }
+]
