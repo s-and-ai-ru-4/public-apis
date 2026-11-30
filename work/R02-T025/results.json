@@ -1,0 +1,63 @@
+{
+  "task": "R02-T025",
+  "student": "Turanya (2601010370)",
+  "category": "Social",
+  "tool_versions": {
+    "python": "3.9.6",
+    "git": "git version 2.50.1 (Apple Git-155)",
+    "platform": "macOS-27.2.1-arm64-arm-64bit"
+  },
+  "expected": {
+    "selected_ok": true,
+    "changes": 0
+  },
+  "actual": {
+    "pinned_ok": true,
+    "head_ok": true,
+    "changes": 0,
+    "entries": [
+      {
+        "name": "4chan",
+        "line_pinned": 2289,
+        "line_head": 2539,
+        "problems": [],
+        "fields": {
+          "name": "4chan",
+          "url": "https://github.com/4chan/4chan-API",
+          "description": "Simple image-based bulletin board dedicated to a variety of topics",
+          "auth": "No",
+          "https": "Yes",
+          "cors": "Yes"
+        }
+      },
+      {
+        "name": "API Direct",
+        "line_pinned": 2290,
+        "line_head": 2540,
+        "problems": [],
+        "fields": {
+          "name": "API Direct",
+          "url": "https://apidirect.io/docs",
+          "description": "Real-time social media data from X, LinkedIn, Reddit, YouTube, Instagram, TikTok, Facebook and news",
+          "auth": "apiKey",
+          "https": "Yes",
+          "cors": "Yes"
+        }
+      },
+      {
+        "name": "Ayrshare",
+        "line_pinned": 2291,
+        "line_head": 2541,
+        "problems": [],
+        "fields": {
+          "name": "Ayrshare",
+          "url": "https://www.ayrshare.com",
+          "description": "Social media APIs to post, get analytics, and manage multiple users social media accounts",
+          "auth": "apiKey",
+          "https": "Yes",
+          "cors": "Yes"
+        }
+      }
+    ]
+  }
+}

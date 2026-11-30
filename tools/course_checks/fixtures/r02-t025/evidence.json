@@ -1,0 +1,50 @@
+[
+  {
+    "name": "Good Social",
+    "field": "auth",
+    "source_url": "https://example.org/good-social/docs",
+    "observed": "Documentation specifies apiKey via Authorization header",
+    "proposed": "apiKey",
+    "status": "confirmed"
+  },
+  {
+    "name": "Good Social",
+    "field": "https",
+    "source_url": "https://example.org/good-social/docs",
+    "observed": "Documentation site says HTTP only on legacy mirror",
+    "proposed": "No",
+    "status": "conflicting"
+  },
+  {
+    "name": "Good Social",
+    "field": "url",
+    "source_url": "https://example.org/good-social/docs",
+    "observed": "connection timed out after 10000ms",
+    "proposed": "",
+    "status": "confirmed"
+  },
+  {
+    "name": "Good Social",
+    "field": "cors",
+    "source_url": "",
+    "observed": "Returns CORS headers",
+    "proposed": "Yes",
+    "status": "confirmed"
+  },
+  {
+    "name": "Outdated Entry",
+    "field": "https",
+    "source_url": "https://new.example.org/social/docs",
+    "observed": "Official API documentation and endpoints now require https://",
+    "proposed": "Yes",
+    "status": "confirmed"
+  },
+  {
+    "name": "Outdated Entry",
+    "field": "cors",
+    "source_url": "https://new.example.org/social/docs",
+    "observed": "CORS enabled on some routes",
+    "proposed": "Sometimes",
+    "status": "confirmed"
+  }
+]

@@ -1,0 +1,83 @@
+[
+  {
+    "name": "4chan",
+    "field": "auth",
+    "source_url": "https://github.com/4chan/4chan-API",
+    "observed": "Documentation specifies 4chan's read-only JSON API requires no authentication.",
+    "proposed": "No",
+    "status": "confirmed",
+    "checked": "2026-12-01"
+  },
+  {
+    "name": "4chan",
+    "field": "https",
+    "source_url": "https://github.com/4chan/4chan-API",
+    "observed": "Endpoints exclusively serve JSON via HTTPS protocols (e.g., https://a.4cdn.org/).",
+    "proposed": "Yes",
+    "status": "confirmed",
+    "checked": "2026-12-01"
+  },
+  {
+    "name": "4chan",
+    "field": "cors",
+    "source_url": "https://github.com/4chan/4chan-API",
+    "observed": "Documentation confirms CORS is supported from origins boards.4chan.org or boards.4channel.org.",
+    "proposed": "Yes",
+    "status": "confirmed",
+    "checked": "2026-12-01"
+  },
+  {
+    "name": "API Direct",
+    "field": "auth",
+    "source_url": "https://apidirect.io/docs",
+    "observed": "Official documentation specifies API key authentication via Authorization header or token query.",
+    "proposed": "apiKey",
+    "status": "confirmed",
+    "checked": "2026-12-01"
+  },
+  {
+    "name": "API Direct",
+    "field": "https",
+    "source_url": "https://apidirect.io/docs",
+    "observed": "Documentation and endpoints are served over HTTPS.",
+    "proposed": "Yes",
+    "status": "confirmed",
+    "checked": "2026-12-01"
+  },
+  {
+    "name": "API Direct",
+    "field": "cors",
+    "source_url": "https://apidirect.io/docs",
+    "observed": "Endpoints support cross-origin requests for web client integrations (CORS: Yes).",
+    "proposed": "Yes",
+    "status": "confirmed",
+    "checked": "2026-12-01"
+  },
+  {
+    "name": "Ayrshare",
+    "field": "auth",
+    "source_url": "https://www.ayrshare.com",
+    "observed": "Official API documentation requires API key authentication via Bearer token header.",
+    "proposed": "apiKey",
+    "status": "confirmed",
+    "checked": "2026-12-01"
+  },
+  {
+    "name": "Ayrshare",
+    "field": "https",
+    "source_url": "https://www.ayrshare.com",
+    "observed": "All API endpoints (https://app.ayrshare.com/api/...) and docs are HTTPS.",
+    "proposed": "Yes",
+    "status": "confirmed",
+    "checked": "2026-12-01"
+  },
+  {
+    "name": "Ayrshare",
+    "field": "cors",
+    "source_url": "https://www.ayrshare.com",
+    "observed": "Ayrshare endpoints support CORS for frontend browser requests.",
+    "proposed": "Yes",
+    "status": "confirmed",
+    "checked": "2026-12-01"
+  }
+]
