@@ -1,0 +1,16 @@
+{
+  "cases": [
+    {
+      "name": "different query",
+      "first": "https://example.com/api?x=1",
+      "second": "https://example.com/api?x=2",
+      "expected_duplicate": false
+    },
+    {
+      "name": "different fragment",
+      "first": "https://example.com/api#one",
+      "second": "https://example.com/api#two",
+      "expected_duplicate": false
+    }
+  ]
+}

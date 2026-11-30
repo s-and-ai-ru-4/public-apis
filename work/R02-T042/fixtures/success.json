@@ -1,0 +1,16 @@
+{
+  "cases": [
+    {
+      "name": "exact match",
+      "first": "https://example.com/api",
+      "second": "https://example.com/api",
+      "expected_duplicate": true
+    },
+    {
+      "name": "scheme and domain case",
+      "first": "HTTPS://EXAMPLE.COM/api",
+      "second": "https://example.com/api",
+      "expected_duplicate": true
+    }
+  ]
+}
