@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Open Weather Fixture",
+    "proposed_category": "Weather",
+    "subject": "Docs title: 'Current weather and forecast API' - the resource serves meteorological data, not job listings",
+    "source_url": "https://example.org/weather"
+  },
+  {
+    "name": "Unsourced Fixture",
+    "proposed_category": "Science & Math",
+    "subject": "Looks like astronomy",
+    "source_url": ""
+  }
+]
