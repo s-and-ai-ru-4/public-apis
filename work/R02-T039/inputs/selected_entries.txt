@@ -1,0 +1,4 @@
+README.md > Books
+A Bíblia Digital | https://www.abibliadigital.com.br/en
+Amanah Sunnah | https://sunnah.amanahagent.cloud/developers
+Bhagavad Gita | https://docs.bhagavadgitaapi.in

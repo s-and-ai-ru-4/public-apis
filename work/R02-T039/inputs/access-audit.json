@@ -1,0 +1,29 @@
+{
+  "A Bíblia Digital": {
+    "auth": "Original project documentation describes optional user tokens; unauthenticated use was rate limited.",
+    "registration": "Historically, a user token could be used; current original service is announced discontinued.",
+    "payment": "Original project described the service as free/open; current service status makes present terms unverified.",
+    "environment": "Original host; official successor is a separate reimplementation at abibliadigital.api.br.",
+    "status": "unverified",
+    "source": "https://github.com/omarciovsena/abibliadigital and https://github.com/omarcoscardoso/abibliadigital-api-br",
+    "note": "Original maintainer announced the original site and APIs were disabled on 2026-08-01. Its official successor repo identifies itself as a reimplementation and documents a free API; unauthenticated GET /api/books returned JSON on 2026-12-01. No API key or account was used."
+  },
+  "Amanah Sunnah": {
+    "auth": "Every request requires X-API-Key; key is for identification only.",
+    "registration": "Generate a free key with app name and email; key is sent by email.",
+    "payment": "Official docs state free, no billing, no rate limits, and no usage caps.",
+    "environment": "HTTPS REST API; no special client environment documented.",
+    "status": "verified",
+    "source": "https://sunnah.amanahagent.cloud/developers",
+    "note": "No credential was created or saved."
+  },
+  "Bhagavad Gita": {
+    "auth": "Unverified; current official URL gives no API auth instructions.",
+    "registration": "Unverified.",
+    "payment": "Unverified.",
+    "environment": "Unverified; current official URL gives no API details.",
+    "status": "unverified",
+    "source": "https://docs.bhagavadgitaapi.in/",
+    "note": "The linked official documentation page currently says the domain may be for sale. Existing README metadata is preserved pending usable provider documentation."
+  }
+}

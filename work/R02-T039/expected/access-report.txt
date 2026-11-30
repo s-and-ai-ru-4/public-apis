@@ -1,0 +1,4 @@
+Line 385: A Bíblia Digital | Auth=`apiKey` | access=unverified | Original maintainer announced the original site and APIs were disabled on 2026-08-01. Its official successor repo identifies itself as a reimplementation and documents a free API; unauthenticated GET /api/books returned JSON on 2026-12-01. No API key or account was used.
+Line 386: Amanah Sunnah | Auth=`apiKey` | access=verified | No credential was created or saved.
+Line 388: Bhagavad Gita | Auth=`apiKey` | access=unverified | The linked official documentation page currently says the domain may be for sale. Existing README metadata is preserved pending usable provider documentation.
+All assigned Books entries have a complete, sourced access audit.
