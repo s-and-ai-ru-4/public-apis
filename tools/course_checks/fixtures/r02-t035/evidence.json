@@ -1,0 +1,18 @@
+[
+  {"name": "Good News", "field": "auth", "source_url": "https://example.org/good-news/docs#auth",
+   "observed": "Docs: pass your access key as ?access_key=", "proposed": "apiKey", "status": "confirmed"},
+  {"name": "Good News", "field": "https", "source_url": "https://example.org/good-news/pricing",
+   "observed": "Docs say HTTPS only on paid plans; pricing page lists HTTPS on free tier", "proposed": "No",
+   "status": "conflicting"},
+  {"name": "Good News", "field": "url", "source_url": "https://example.org/good-news",
+   "observed": "request failed: timeout after 10s", "proposed": "", "status": "confirmed"},
+  {"name": "Good News", "field": "cors", "source_url": "",
+   "observed": "Access-Control-Allow-Origin: *", "proposed": "Yes", "status": "confirmed"},
+  {"name": "Old Link", "field": "https", "source_url": "https://new.example.org/apis/old-link/",
+   "observed": "Official API page and endpoints are served over https://", "proposed": "Yes", "status": "confirmed"},
+  {"name": "Old Link", "field": "url", "source_url": "https://new.example.org/apis/old-link/",
+   "observed": "Legacy API retired; collection now served by the new API at this page",
+   "proposed": "https://new.example.org/apis/old-link/", "status": "confirmed"},
+  {"name": "Old Link", "field": "cors", "source_url": "https://new.example.org/apis/old-link/",
+   "observed": "Docs mention CORS support", "proposed": "Sometimes", "status": "confirmed"}
+]
