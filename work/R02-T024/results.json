@@ -1,0 +1,97 @@
+{
+  "task": "R02-T024",
+  "student": "Turanya (2601010370)",
+  "category": "Email",
+  "tool_versions": {
+    "python": "3.9.6",
+    "git": "git version 2.50.1 (Apple Git-155)",
+    "platform": "macOS-27.2.1-arm64-arm-64bit"
+  },
+  "expected": {
+    "selected_entries_status": "KEEP",
+    "fixture_moves": 1,
+    "fixture_heading_problems": 3,
+    "fixture_duplicate_entries": 1
+  },
+  "actual": {
+    "pinned_selected": [
+      {
+        "line": 983,
+        "name": "mailboxlayer",
+        "url": "https://mailboxlayer.com?utm_source=Github&utm_medium=Referral&utm_campaign=Public-apis-repo-Best-sellers",
+        "description": "Email address validation",
+        "subject_terms": [
+          "email"
+        ],
+        "status": "KEEP"
+      },
+      {
+        "line": 984,
+        "name": "AGPC Domain Check",
+        "url": "https://guild.tradeuniquecapital.com/api",
+        "description": "Check a domain's SPF, DKIM, DMARC and MX with a graded shareable report",
+        "subject_terms": [
+          "spf",
+          "dkim",
+          "dmarc",
+          "mx"
+        ],
+        "status": "KEEP"
+      },
+      {
+        "line": 985,
+        "name": "Atomic Mail",
+        "url": "https://atomic-mail.github.io/atomic-mail-agentic/",
+        "description": "Email for AI agents: programmatic inbox creation and send/receive over JMAP",
+        "subject_terms": [
+          "email",
+          "mail",
+          "inbox",
+          "jmap"
+        ],
+        "status": "KEEP"
+      }
+    ],
+    "head_selected": [
+      {
+        "line": 1116,
+        "name": "mailboxlayer",
+        "url": "https://mailboxlayer.com?utm_source=Github&utm_medium=Referral&utm_campaign=Public-apis-repo-Best-sellers",
+        "description": "Email address validation",
+        "subject_terms": [
+          "email"
+        ],
+        "status": "KEEP"
+      },
+      {
+        "line": 1118,
+        "name": "AGPC Domain Check",
+        "url": "https://guild.tradeuniquecapital.com/api",
+        "description": "Check a domain's SPF, DKIM, DMARC and MX with a graded shareable report",
+        "subject_terms": [
+          "spf",
+          "dkim",
+          "dmarc",
+          "mx"
+        ],
+        "status": "KEEP"
+      },
+      {
+        "line": 1120,
+        "name": "Atomic Mail",
+        "url": "https://atomic-mail.github.io/atomic-mail-agentic/",
+        "description": "Email for AI agents: programmatic inbox creation and send/receive over JMAP",
+        "subject_terms": [
+          "email",
+          "mail",
+          "inbox",
+          "jmap"
+        ],
+        "status": "KEEP"
+      }
+    ],
+    "fixture_moves": 1,
+    "fixture_heading_problems": 3,
+    "fixture_duplicate_entries": 1
+  }
+}

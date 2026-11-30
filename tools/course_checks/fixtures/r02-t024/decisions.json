@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Open Weather Fixture",
+    "proposed_category": "Weather",
+    "subject": "Docs title: 'Current weather and forecast API' - serves meteorological data, not email service",
+    "source_url": "https://example.org/weather"
+  },
+  {
+    "name": "Unsourced Fixture",
+    "proposed_category": "Weather",
+    "subject": "Looks like weather",
+    "source_url": ""
+  }
+]

@@ -1,0 +1,19 @@
+PASS  deliberately misplaced Weather fixture is moved with evidence
+PASS  proposed move cites resource's actual subject and source URL
+PASS  valid Email entry preserved: mailboxlayer
+PASS  valid Email entry preserved: AGPC Domain Check
+PASS  valid Email entry preserved: Atomic Mail
+PASS  valid Email entry preserved: Disify
+PASS  valid Email entry preserved: Kickbox
+PASS  off-topic entry without decision is REVIEW, not MOVE
+PASS  Email entry mentioning other topics is not reclassified by keyword
+PASS  decision without source URL is rejected
+PASS  repeated '### Email' heading is flagged
+PASS  heading missing from Index is flagged
+PASS  Index item without heading is flagged
+PASS  no false heading problem for Weather
+PASS  entry listed twice is reported
+PASS  no result removes a link
+PASS  real README: selected Email entries are KEEP
+
+17/17 checks passed
