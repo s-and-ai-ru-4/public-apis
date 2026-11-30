@@ -1,0 +1,50 @@
+[
+  {
+    "url": "https://amiiboapi.com/",
+    "label": "CONNECTION_ERROR",
+    "attempts": [
+      {
+        "method": "HEAD",
+        "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+        "label": "CONNECTION_ERROR"
+      }
+    ],
+    "get_fallback": false,
+    "name": "AmiiboAPI",
+    "line": 1263,
+    "checked": "2026-11-28T18:27:19Z",
+    "recommendation": "KEEP - connection failed; retry later"
+  },
+  {
+    "url": "http://acnhapi.com/",
+    "label": "DNS_FAILURE",
+    "attempts": [
+      {
+        "method": "HEAD",
+        "error": "URLError: <urlopen error [Errno -2] Name or service not known>",
+        "label": "DNS_FAILURE"
+      }
+    ],
+    "get_fallback": false,
+    "name": "Animal Crossing: New Horizons",
+    "line": 1264,
+    "checked": "2026-11-28T18:27:19Z",
+    "recommendation": "KEEP - host did not resolve from this network; check manually"
+  },
+  {
+    "url": "https://api.astroworldmc.com",
+    "label": "CONNECTION_ERROR",
+    "attempts": [
+      {
+        "method": "HEAD",
+        "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+        "label": "CONNECTION_ERROR"
+      }
+    ],
+    "get_fallback": false,
+    "name": "Astroworld",
+    "line": 1265,
+    "checked": "2026-11-28T18:27:19Z",
+    "recommendation": "KEEP - connection failed; retry later"
+  }
+]

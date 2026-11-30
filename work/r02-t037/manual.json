@@ -1,0 +1,27 @@
+[
+  {
+    "name": "Animal Crossing: New Horizons",
+    "confirmed_missing": false,
+    "evidence": "",
+    "notes": [
+      "https://github.com/alexislours/ACNHAPI - repository archived by the owner on 20 Apr 2023 (read-only); README still describes the API as free, no auth, HTTP or HTTPS",
+      "https://www.apibouncer.com/apis/460/animal-crossing-new-horizons - third-party monitor marks it dead (last verified 2026-04-01) but says it may be temporary or probe-blocking",
+      "No maintainer shutdown notice found. Not confirmed: open http://acnhapi.com/ and https://acnhapi.com/v1/villagers/1 in a browser before proposing removal"
+    ],
+    "checked": "2026-11-28"
+  },
+  {
+    "name": "AmiiboAPI",
+    "confirmed_missing": false,
+    "evidence": "",
+    "notes": ["Not reachable from the course sandbox (egress proxy refused the host). No evidence the service is gone."],
+    "checked": "2026-11-28"
+  },
+  {
+    "name": "Astroworld",
+    "confirmed_missing": false,
+    "evidence": "",
+    "notes": ["Not reachable from the course sandbox (egress proxy refused the host). No evidence the service is gone."],
+    "checked": "2026-11-28"
+  }
+]
