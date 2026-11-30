@@ -1,0 +1,2 @@
+FAIL: URL fragment not preserved: https://example.com/docs/api#tracking-v2
+Exit code: 1
