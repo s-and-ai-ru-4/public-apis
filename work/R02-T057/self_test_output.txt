@@ -1,0 +1,2 @@
+PASS: Offline self-tests succeeded (valid fixture preserved & malformed fixture rejected with line numbers 5, 6).
+Exit code: 0
