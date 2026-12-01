@@ -1,0 +1,70 @@
+{
+  "EPO": {
+    "after": {
+      "url": "https://developers.epo.org/",
+      "description": "European patent data through OPS; registered OAuth credentials; free weekly quota, paid overages",
+      "auth": "OAuth",
+      "https": "Yes",
+      "cors": "Unknown"
+    },
+    "facts": "OPS is REST/XML; its portal requires user registration and OAuth. Terms define free weekly volume and a yearly subscription charge above the free threshold.",
+    "decision": "Clarify the description; retain the existing auth, HTTPS, and unknown CORS values.",
+    "sources": [
+      "https://developers.epo.org/",
+      "https://developers.epo.org/sites/default/files/terms_and_conditions_OPS%202.0%20EN_DE_FR.pdf"
+    ],
+    "before": {
+      "url": "https://developers.epo.org/",
+      "description": "European patent search system api",
+      "auth": "OAuth",
+      "https": "Yes",
+      "cors": "Unknown"
+    }
+  },
+  "PatentsView": {
+    "after": {
+      "url": "https://www.uspto.gov/ip-policy/economic-research/patentsview",
+      "description": "US patent research data on USPTO ODP; ODP access requires an account and API key",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Unknown"
+    },
+    "facts": "USPTO announced PatentsView migration to ODP and a temporary pause of API functions. Current USPTO PatentsView page reports updated data and links to data tools; ODP requires a USPTO.gov account, and its API search docs require an API key. The current PatentSearch endpoint is not identified in the reviewed docs.",
+    "decision": "Point to USPTO's current PatentsView page and record ODP account/key requirements for the documented portal API route; flag the exact replacement PatentSearch endpoint for maintainer review.",
+    "sources": [
+      "https://www.uspto.gov/subscription-center/2026/patentsview-migrating-uspto-open-data-portal-march-20",
+      "https://www.uspto.gov/ip-policy/economic-research/patentsview",
+      "https://data.uspto.gov/apis/getting-started",
+      "https://data.uspto.gov/apis/bulk-data/search"
+    ],
+    "before": {
+      "url": "https://patentsview.org/apis/purpose",
+      "description": "API is intended to explore and visualize trends/patterns across the US innovation landscape",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Unknown"
+    }
+  },
+  "TIPO": {
+    "after": {
+      "url": "https://www.tipo.gov.tw/wSite/public/Attachment/0/f1745825024395.pdf",
+      "description": "Taiwan public patent information API; apply for account credentials and use a bearer token",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Unknown"
+    },
+    "facts": "The current official API manual documents account/password application, Basic authentication to obtain a token, Bearer authentication for subsequent calls, and HTTPS. The manual does not establish price or CORS support.",
+    "decision": "Replace the stale portal link with the official API manual and clarify the account/token steps; retain apiKey and HTTPS, and keep CORS Unknown.",
+    "sources": [
+      "https://www.tipo.gov.tw/tw/tipo1/421-21270.html",
+      "https://www.tipo.gov.tw/wSite/public/Attachment/0/f1745825024395.pdf"
+    ],
+    "before": {
+      "url": "https://tiponet.tipo.gov.tw/Gazette/OpenData/OD/OD05.aspx?QryDS=API00",
+      "description": "Taiwan patent search system api",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Unknown"
+    }
+  }
+}

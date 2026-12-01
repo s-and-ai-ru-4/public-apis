@@ -1,0 +1,4 @@
+README.md > Patent
+EPO | https://developers.epo.org/
+PatentsView | https://patentsview.org/apis/purpose
+TIPO | https://tiponet.tipo.gov.tw/Gazette/OpenData/OD/OD05.aspx?QryDS=API00
