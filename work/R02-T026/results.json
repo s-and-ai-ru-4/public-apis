@@ -1,0 +1,82 @@
+{
+  "task": "R02-T026",
+  "student": "Turanya (2601010370)",
+  "category": "Development",
+  "tool_versions": {
+    "python": "3.9.6",
+    "git": "git version 2.50.1 (Apple Git-155)",
+    "platform": "macOS-27.2.1-arm64-arm-64bit"
+  },
+  "expected": {
+    "fixture_total_rows": 22,
+    "fixture_valid_rows": 9,
+    "fixture_invalid_rows": 13,
+    "selected_entries_outcome": "VALID",
+    "offline_network_disabled": true
+  },
+  "actual": {
+    "fixture_total_rows": 22,
+    "fixture_valid_rows": 9,
+    "fixture_invalid_rows": 13,
+    "self_test_tests_run": 5,
+    "self_test_passed": true,
+    "pinned_selected": [
+      {
+        "line": 666,
+        "name": "Userstack",
+        "url": "https://userstack.com/?utm_source=Github&utm_medium=Referral&utm_campaign=Public-apis-repo-Best-sellers",
+        "outcome": "VALID",
+        "errors": []
+      },
+      {
+        "line": 667,
+        "name": "24 Pull Requests",
+        "url": "https://24pullrequests.com/api",
+        "outcome": "VALID",
+        "errors": []
+      },
+      {
+        "line": 668,
+        "name": "Aether Bridge",
+        "url": "https://a-to-mind.com",
+        "outcome": "VALID",
+        "errors": []
+      }
+    ],
+    "head_selected": [
+      {
+        "line": 753,
+        "name": "Userstack",
+        "url": "https://userstack.com/?utm_source=Github&utm_medium=Referral&utm_campaign=Public-apis-repo-Best-sellers",
+        "outcome": "VALID",
+        "errors": []
+      },
+      {
+        "line": 754,
+        "name": "24 Pull Requests",
+        "url": "https://24pullrequests.com/api",
+        "outcome": "VALID",
+        "errors": []
+      },
+      {
+        "line": 755,
+        "name": "Aether Bridge",
+        "url": "https://a-to-mind.com",
+        "outcome": "VALID",
+        "errors": []
+      }
+    ],
+    "pinned_section_summary": {
+      "total": 226,
+      "valid": 225,
+      "invalid": 1,
+      "invalid_lines": [833]
+    },
+    "head_section_summary": {
+      "total": 256,
+      "valid": 255,
+      "invalid": 1,
+      "invalid_lines": [939]
+    }
+  }
+}

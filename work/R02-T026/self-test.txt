@@ -1,0 +1,10 @@
+test_every_fixture_row_has_an_expectation (__main__.FixtureTests) ... ok
+test_expected_outcomes (__main__.FixtureTests) ... ok
+test_network_guard_is_active (__main__.FixtureTests) ... ok
+test_real_readme_section_parses_offline (__main__.FixtureTests) ... ok
+test_selected_entries_are_valid (__main__.FixtureTests) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.096s
+
+OK

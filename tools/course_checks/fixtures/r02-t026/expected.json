@@ -1,0 +1,114 @@
+{
+  "6": {
+    "case": "valid: selected entry 1 (query parameters)",
+    "outcome": "VALID",
+    "name": "Userstack",
+    "url": "https://userstack.com/?utm_source=Github&utm_medium=Referral&utm_campaign=Public-apis-repo-Best-sellers"
+  },
+  "7": {
+    "case": "valid: selected entry 2",
+    "outcome": "VALID",
+    "name": "24 Pull Requests",
+    "url": "https://24pullrequests.com/api"
+  },
+  "8": {
+    "case": "valid: selected entry 3",
+    "outcome": "VALID",
+    "name": "Aether Bridge",
+    "url": "https://a-to-mind.com"
+  },
+  "9": {
+    "case": "valid: non-ASCII description",
+    "outcome": "VALID"
+  },
+  "10": {
+    "case": "unusual URL: hash-bang fragment",
+    "outcome": "VALID",
+    "url": "https://example.org/docs#!/v1/auth"
+  },
+  "11": {
+    "case": "unusual URL: balanced parentheses",
+    "outcome": "VALID",
+    "url": "https://en.wikipedia.org/wiki/API_(computing)"
+  },
+  "12": {
+    "case": "unusual URL: query string and &",
+    "outcome": "VALID",
+    "url": "https://example.org/api?a=1&b=2&utm_source=Github"
+  },
+  "13": {
+    "case": "unusual URL: percent-encoding",
+    "outcome": "VALID",
+    "url": "https://example.org/docs/%C3%BCbersicht"
+  },
+  "14": {
+    "case": "unusual URL: non-ASCII host",
+    "outcome": "VALID",
+    "url": "https://例え.jp/api"
+  },
+  "15": {
+    "case": "unusual URL: raw pipe",
+    "outcome": "INVALID",
+    "error": "unescaped '|' in URL"
+  },
+  "16": {
+    "case": "unusual URL: space",
+    "outcome": "INVALID",
+    "error": "title must be a single Markdown link"
+  },
+  "17": {
+    "case": "unusual URL: trailing space",
+    "outcome": "INVALID",
+    "error": "title must be a single Markdown link"
+  },
+  "18": {
+    "case": "malformed: missing scheme",
+    "outcome": "INVALID",
+    "error": "title must be a single Markdown link"
+  },
+  "19": {
+    "case": "malformed: title not a link",
+    "outcome": "INVALID",
+    "error": "title must be a single Markdown link"
+  },
+  "20": {
+    "case": "malformed: 4 columns",
+    "outcome": "INVALID",
+    "error": "expected 5 columns, found 4"
+  },
+  "21": {
+    "case": "malformed: 6 columns",
+    "outcome": "INVALID",
+    "error": "expected 5 columns, found 6"
+  },
+  "22": {
+    "case": "malformed: missing closing pipe",
+    "outcome": "INVALID",
+    "error": "row does not end with '|'"
+  },
+  "23": {
+    "case": "malformed: invalid Auth value",
+    "outcome": "INVALID",
+    "error": "Auth 'ApiKey' is not one of"
+  },
+  "24": {
+    "case": "malformed: Auth missing backticks",
+    "outcome": "INVALID",
+    "error": "must be wrapped in backticks"
+  },
+  "25": {
+    "case": "malformed: invalid CORS value",
+    "outcome": "INVALID",
+    "error": "CORS 'Maybe'"
+  },
+  "26": {
+    "case": "malformed: padding",
+    "outcome": "INVALID",
+    "error": "padded with exactly one space"
+  },
+  "27": {
+    "case": "malformed: description over 100 characters",
+    "outcome": "INVALID",
+    "error": "max 100"
+  }
+}
