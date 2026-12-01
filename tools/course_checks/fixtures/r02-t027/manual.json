@@ -1,0 +1,17 @@
+[
+  {
+    "name": "Confirmed Missing Fixture",
+    "confirmed_missing": true,
+    "evidence": "Maintainer archived repository and posted official shutdown notice."
+  },
+  {
+    "name": "Unconfirmed Fixture",
+    "confirmed_missing": false,
+    "evidence": "Single 404 observed."
+  },
+  {
+    "name": "Missing Evidence Fixture",
+    "confirmed_missing": true,
+    "evidence": ""
+  }
+]

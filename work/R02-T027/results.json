@@ -1,0 +1,66 @@
+{
+  "task": "R02-T027",
+  "student": "Turanya (2601010370)",
+  "category": "Machine Learning",
+  "tool_versions": {
+    "python": "3.9.6",
+    "git": "git version 2.50.1 (Apple Git-155)",
+    "platform": "macOS-27.2.1-arm64-arm-64bit"
+  },
+  "expected": {
+    "self_test_checks": 30,
+    "distinct_required_labels": ["OK", "NOT_FOUND", "RATE_LIMITED", "TIMEOUT"],
+    "head_405_get_fallback": true,
+    "live_selected_recommendation": "KEEP"
+  },
+  "actual": {
+    "self_test_checks_passed": 30,
+    "self_test_exit_code": 0,
+    "pinned_selected": [
+      {
+        "line": 1747,
+        "name": "AI Economics Tools",
+        "url": "https://piszczek.pl/tools/api"
+      },
+      {
+        "line": 1748,
+        "name": "AI For Thai",
+        "url": "https://aiforthai.in.th/index.php"
+      },
+      {
+        "line": 1749,
+        "name": "AI Stupid Level",
+        "url": "https://aistupidlevel.info/api-docs"
+      }
+    ],
+    "head_selected": [
+      {
+        "line": 1948,
+        "name": "AI Economics Tools",
+        "url": "https://piszczek.pl/tools/api",
+        "label": "OK",
+        "status": 200,
+        "get_fallback": false,
+        "recommendation": "KEEP"
+      },
+      {
+        "line": 1949,
+        "name": "AI For Thai",
+        "url": "https://aiforthai.in.th/index.php",
+        "label": "OK",
+        "status": 200,
+        "get_fallback": false,
+        "recommendation": "KEEP"
+      },
+      {
+        "line": 1951,
+        "name": "AI Stupid Level",
+        "url": "https://aistupidlevel.info/api-docs",
+        "label": "OK",
+        "status": 200,
+        "get_fallback": false,
+        "recommendation": "KEEP"
+      }
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+[
+  {
+    "name": "AI Economics Tools",
+    "confirmed_missing": false,
+    "evidence": "",
+    "notes": [
+      "Live probe returned HTTP 200 (HEAD) on 2026-12-01."
+    ],
+    "checked": "2026-12-01"
+  },
+  {
+    "name": "AI For Thai",
+    "confirmed_missing": false,
+    "evidence": "",
+    "notes": [
+      "Live probe returned HTTP 200 (HEAD) on 2026-12-01."
+    ],
+    "checked": "2026-12-01"
+  },
+  {
+    "name": "AI Stupid Level",
+    "confirmed_missing": false,
+    "evidence": "",
+    "notes": [
+      "Live probe returned HTTP 200 (HEAD) on 2026-12-01."
+    ],
+    "checked": "2026-12-01"
+  }
+]

@@ -1,0 +1,98 @@
+[
+  {
+    "id": "u200",
+    "url": "https://example.org/ok",
+    "head": 200,
+    "get": 200,
+    "expected_label": "OK",
+    "expected_get_fallback": false,
+    "expected_recommendation_prefix": "KEEP"
+  },
+  {
+    "id": "u404",
+    "url": "https://example.org/missing",
+    "head": 404,
+    "get": 404,
+    "expected_label": "NOT_FOUND",
+    "expected_get_fallback": false,
+    "expected_recommendation_prefix": "KEEP"
+  },
+  {
+    "id": "u410",
+    "url": "https://example.org/gone",
+    "head": 410,
+    "get": 410,
+    "expected_label": "NOT_FOUND",
+    "expected_get_fallback": false,
+    "expected_recommendation_prefix": "KEEP"
+  },
+  {
+    "id": "u429",
+    "url": "https://example.org/limited",
+    "head": 429,
+    "get": 429,
+    "expected_label": "RATE_LIMITED",
+    "expected_get_fallback": false,
+    "expected_recommendation_prefix": "KEEP"
+  },
+  {
+    "id": "u405",
+    "url": "https://example.org/nohead",
+    "head": 405,
+    "get": 200,
+    "expected_label": "OK",
+    "expected_get_fallback": true,
+    "expected_recommendation_prefix": "KEEP"
+  },
+  {
+    "id": "u501",
+    "url": "https://example.org/nohead501",
+    "head": 501,
+    "get": 200,
+    "expected_label": "OK",
+    "expected_get_fallback": true,
+    "expected_recommendation_prefix": "KEEP"
+  },
+  {
+    "id": "u403",
+    "url": "https://example.org/forbidden",
+    "head": 403,
+    "get": 403,
+    "expected_label": "FORBIDDEN",
+    "expected_get_fallback": false,
+    "expected_recommendation_prefix": "KEEP"
+  },
+  {
+    "id": "u503",
+    "url": "https://example.org/broken",
+    "head": 503,
+    "get": 503,
+    "expected_label": "SERVER_ERROR",
+    "expected_get_fallback": false,
+    "expected_recommendation_prefix": "KEEP"
+  },
+  {
+    "id": "utimeout",
+    "url": "https://example.org/slow",
+    "error": "timeout",
+    "expected_label": "TIMEOUT",
+    "expected_get_fallback": false,
+    "expected_recommendation_prefix": "KEEP"
+  },
+  {
+    "id": "udns",
+    "url": "https://nonexistent.invalid/",
+    "error": "dns",
+    "expected_label": "DNS_FAILURE",
+    "expected_get_fallback": false,
+    "expected_recommendation_prefix": "KEEP"
+  },
+  {
+    "id": "urefused",
+    "url": "https://example.org/refused",
+    "error": "refused",
+    "expected_label": "CONNECTION_ERROR",
+    "expected_get_fallback": false,
+    "expected_recommendation_prefix": "KEEP"
+  }
+]

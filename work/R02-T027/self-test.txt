@@ -1,0 +1,32 @@
+PASS  fixture u200 -> OK (fallback=False)
+PASS  fixture u404 -> NOT_FOUND (fallback=False)
+PASS  fixture u410 -> NOT_FOUND (fallback=False)
+PASS  fixture u429 -> RATE_LIMITED (fallback=False)
+PASS  fixture u405 -> OK (fallback=True)
+PASS  fixture u501 -> OK (fallback=True)
+PASS  fixture u403 -> FORBIDDEN (fallback=False)
+PASS  fixture u503 -> SERVER_ERROR (fallback=False)
+PASS  fixture utimeout -> TIMEOUT (fallback=False)
+PASS  fixture udns -> DNS_FAILURE (fallback=False)
+PASS  fixture urefused -> CONNECTION_ERROR (fallback=False)
+PASS  200, 404, 429, and timeout fixtures produce distinct labels
+PASS  HEAD-405/GET-200 records both HEAD 405 and GET 200 attempts
+PASS  loopback /ok -> OK
+PASS  loopback /missing -> NOT_FOUND
+PASS  loopback /gone -> NOT_FOUND
+PASS  loopback /limited -> RATE_LIMITED
+PASS  loopback /nohead -> OK
+PASS  loopback /nohead501 -> OK
+PASS  loopback /slow -> TIMEOUT
+PASS  loopback /forbidden -> FORBIDDEN
+PASS  loopback /broken -> SERVER_ERROR
+PASS  loopback HEAD 405 used GET fallback
+PASS  loopback HEAD 501 used GET fallback
+PASS  automated 404 alone is NOT recommended for removal
+PASS  every automated failure label recommends KEEP
+PASS  unconfirmed manual entry stays KEEP
+PASS  confirmed manual entry without evidence stays KEEP
+PASS  manually confirmed missing resource with evidence recommends REMOVE
+PASS  real README: selected Machine Learning entries present
+
+30/30 checks passed

@@ -1,0 +1,50 @@
+[
+  {
+    "url": "https://piszczek.pl/tools/api",
+    "label": "OK",
+    "status": 200,
+    "attempts": [
+      {
+        "method": "HEAD",
+        "status": 200
+      }
+    ],
+    "get_fallback": false,
+    "name": "AI Economics Tools",
+    "line": 1948,
+    "checked": "2026-12-01T11:22:58Z",
+    "recommendation": "KEEP"
+  },
+  {
+    "url": "https://aiforthai.in.th/index.php",
+    "label": "OK",
+    "status": 200,
+    "attempts": [
+      {
+        "method": "HEAD",
+        "status": 200
+      }
+    ],
+    "get_fallback": false,
+    "name": "AI For Thai",
+    "line": 1949,
+    "checked": "2026-12-01T11:22:59Z",
+    "recommendation": "KEEP"
+  },
+  {
+    "url": "https://aistupidlevel.info/api-docs",
+    "label": "OK",
+    "status": 200,
+    "attempts": [
+      {
+        "method": "HEAD",
+        "status": 200
+      }
+    ],
+    "get_fallback": false,
+    "name": "AI Stupid Level",
+    "line": 1951,
+    "checked": "2026-12-01T11:22:59Z",
+    "recommendation": "KEEP"
+  }
+]
