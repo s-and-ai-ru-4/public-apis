@@ -1,0 +1,4 @@
+README.md categories: Personality and Science & Math
+Advice Slip | https://api.adviceslip.com/
+Astro Agents | https://astro-agent.dev/llms.txt
+AstroWay | https://api.astroway.info/docs/

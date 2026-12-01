@@ -1,0 +1,67 @@
+{
+  "locations": {
+    "Advice Slip": [
+      {
+        "line": 10,
+        "category": "Personality",
+        "url": "https://api.adviceslip.com/",
+        "description": "Advice"
+      }
+    ],
+    "Astro Agents": [
+      {
+        "line": 11,
+        "category": "Personality",
+        "url": "https://astro-agent.dev/llms.txt",
+        "description": "Astronomy"
+      }
+    ],
+    "AstroWay": [
+      {
+        "line": 12,
+        "category": "Personality",
+        "url": "https://api.astroway.info/docs/",
+        "description": "Astrology"
+      }
+    ]
+  },
+  "headings": [
+    [
+      "Personality",
+      1
+    ],
+    [
+      "Science & Math",
+      2
+    ],
+    [
+      "Personality",
+      20
+    ]
+  ],
+  "decisions": {
+    "Advice Slip": {
+      "before_category": "Personality",
+      "after_category": "Personality",
+      "decision": "Keep in Personality: the official API returns random advice slips for personal guidance.",
+      "source": "https://api.adviceslip.com/"
+    },
+    "Astro Agents": {
+      "before_category": "Personality",
+      "after_category": "Science & Math",
+      "decision": "Move to Science & Math: official docs describe astronomical data/computation using NASA/JPL DE440, not astrology or personality readings.",
+      "source": "https://astro-agent.dev/docs"
+    },
+    "AstroWay": {
+      "before_category": "Personality",
+      "after_category": "Personality",
+      "decision": "Keep in Personality: official docs describe astrology calculations including natal charts, synastry, and horoscopes.",
+      "source": "https://api.astroway.info/en/getting-started/"
+    }
+  },
+  "expected_valid": false,
+  "expected_issues": [
+    "Astro Agents: misplaced under Personality; expected Science & Math",
+    "Repeated heading Personality"
+  ]
+}
