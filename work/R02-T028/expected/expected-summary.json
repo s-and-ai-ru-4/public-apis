@@ -1,0 +1,28 @@
+{
+  "valid_non_english_fixture": {
+    "valid": true,
+    "preserved_utf8_titles": ["Le Monde Édition", "日本語ニュース"]
+  },
+  "malformed_fixture": {
+    "valid": false,
+    "error_lines": [9, 10, 11]
+  },
+  "unordered_fixture": {
+    "in_order": false,
+    "violation_line": 8,
+    "proposed_sorted_titles": [
+      "Associated Press",
+      "Chronicling America",
+      "MarketAux",
+      "Mediastack",
+      "New York Times"
+    ]
+  },
+  "readme_news_selected_row_errors": 0,
+  "readme_news_ordering_violation": {
+    "line_head": 2063,
+    "line_pinned": 1854,
+    "entry": "Mediastack",
+    "next_entry": "Associated Press"
+  }
+}
