@@ -1,0 +1,22 @@
+{
+  "decisions": {
+    "Axolotl": {
+      "reviewer": "Saksham Kumar (2601010311)",
+      "decision": "KEEP_NO_CHANGE",
+      "rationale": "Official specification page confirms Auth=No, HTTPS=Yes, CORS=No.",
+      "proposed_after": null
+    },
+    "Breed Health Score": {
+      "reviewer": "Saksham Kumar (2601010311)",
+      "decision": "HOLD_UNVERIFIED_TIMEOUT",
+      "rationale": "DNS resolves to Cloudflare edge IPs, but automated TLS handshake timed out. Per policy, never remove a link solely because a single automated request failed.",
+      "proposed_after": null
+    },
+    "Cat Facts": {
+      "reviewer": "Saksham Kumar (2601010311)",
+      "decision": "KEEP_NO_CHANGE",
+      "rationale": "Documentation site and /facts endpoint spec confirm free keyless access over HTTPS; catalogue metadata remains valid.",
+      "proposed_after": null
+    }
+  }
+}

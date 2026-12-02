@@ -1,0 +1,10 @@
+test_deterministic_stable_output_on_fixtures (__main__.SelfTestSuite.test_deterministic_stable_output_on_fixtures) ... ok
+test_exact_lines_and_fact_recommendation_separation (__main__.SelfTestSuite.test_exact_lines_and_fact_recommendation_separation) ... ok
+test_missing_decision_raises_failure (__main__.SelfTestSuite.test_missing_decision_raises_failure) ... ok
+test_real_readme_animals_section (__main__.SelfTestSuite.test_real_readme_animals_section) ... ok
+test_single_timeout_never_removes_entry (__main__.SelfTestSuite.test_single_timeout_never_removes_entry) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.002s
+
+OK

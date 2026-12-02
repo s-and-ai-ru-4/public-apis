@@ -1,0 +1,109 @@
+{
+  "task": "R02-T030",
+  "section": "Animals",
+  "section_line": 212,
+  "source_rev": "working-tree",
+  "observation_date": "2026-12-03",
+  "mode": "offline-fixture",
+  "entries": [
+    {
+      "name": "Axolotl",
+      "source_line": 215,
+      "before_metadata": {
+        "url": "https://theaxolotlapi.netlify.app/",
+        "description": "Collection of axolotl pictures and facts",
+        "auth": "No",
+        "https": "Yes",
+        "cors": "No"
+      },
+      "after_metadata": {
+        "url": "https://theaxolotlapi.netlify.app/",
+        "description": "Collection of axolotl pictures and facts",
+        "auth": "No",
+        "https": "Yes",
+        "cors": "No"
+      },
+      "changed": false,
+      "observed_facts": {
+        "observation_date": "2026-12-03",
+        "url": "https://theaxolotlapi.netlify.app/",
+        "http_status": 200,
+        "final_url": "https://theaxolotlapi.netlify.app/",
+        "error": null,
+        "summary": "HTTP 200 OK; specification page states 'Axolotl does not requires an API Key', 'Axolotl supports HTTPS', and 'Axolotl does not have CORS support for entry'."
+      },
+      "recommendations": {
+        "decision": "KEEP_NO_CHANGE",
+        "reviewer": "Saksham Kumar (2601010311)",
+        "rationale": "Official specification page confirms Auth=No, HTTPS=Yes, CORS=No.",
+        "catalogue_edit_needed": false
+      }
+    },
+    {
+      "name": "Breed Health Score",
+      "source_line": 216,
+      "before_metadata": {
+        "url": "https://breedhealthscore.com/developers/",
+        "description": "Dog breed health scores, median lifespans and conditions",
+        "auth": "No",
+        "https": "Yes",
+        "cors": "No"
+      },
+      "after_metadata": {
+        "url": "https://breedhealthscore.com/developers/",
+        "description": "Dog breed health scores, median lifespans and conditions",
+        "auth": "No",
+        "https": "Yes",
+        "cors": "No"
+      },
+      "changed": false,
+      "observed_facts": {
+        "observation_date": "2026-12-03",
+        "url": "https://breedhealthscore.com/developers/",
+        "http_status": null,
+        "final_url": "https://breedhealthscore.com/developers/",
+        "error": "TLS_HANDSHAKE_TIMEOUT",
+        "summary": "DNS resolved (172.67.218.220, 104.21.45.206); TLS handshake timed out after 10s (curl exit 28)."
+      },
+      "recommendations": {
+        "decision": "HOLD_UNVERIFIED_TIMEOUT",
+        "reviewer": "Saksham Kumar (2601010311)",
+        "rationale": "DNS resolves to Cloudflare edge IPs, but automated TLS handshake timed out. Per policy, never remove a link solely because a single automated request failed.",
+        "catalogue_edit_needed": false
+      }
+    },
+    {
+      "name": "Cat Facts",
+      "source_line": 217,
+      "before_metadata": {
+        "url": "https://alexwohlbruck.github.io/cat-facts/",
+        "description": "Daily cat facts",
+        "auth": "No",
+        "https": "Yes",
+        "cors": "No"
+      },
+      "after_metadata": {
+        "url": "https://alexwohlbruck.github.io/cat-facts/",
+        "description": "Daily cat facts",
+        "auth": "No",
+        "https": "Yes",
+        "cors": "No"
+      },
+      "changed": false,
+      "observed_facts": {
+        "observation_date": "2026-12-03",
+        "url": "https://alexwohlbruck.github.io/cat-facts/",
+        "http_status": 200,
+        "final_url": "https://alexwohlbruck.github.io/cat-facts/",
+        "error": null,
+        "summary": "HTTP 200 OK; /docs/ documents public keyless /facts endpoint on https://cat-fact.herokuapp.com (manual login only for /users); GitHub Pages doc host sends ACAO: *."
+      },
+      "recommendations": {
+        "decision": "KEEP_NO_CHANGE",
+        "reviewer": "Saksham Kumar (2601010311)",
+        "rationale": "Documentation site and /facts endpoint spec confirm free keyless access over HTTPS; catalogue metadata remains valid.",
+        "catalogue_edit_needed": false
+      }
+    }
+  ]
+}

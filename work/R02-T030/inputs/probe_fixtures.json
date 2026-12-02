@@ -1,0 +1,29 @@
+{
+  "observation_date": "2026-12-03",
+  "probes": {
+    "Axolotl": {
+      "url": "https://theaxolotlapi.netlify.app/",
+      "dns_resolved": true,
+      "http_status": 200,
+      "final_url": "https://theaxolotlapi.netlify.app/",
+      "error": null,
+      "observed_fact": "HTTP 200 OK; specification page states 'Axolotl does not requires an API Key', 'Axolotl supports HTTPS', and 'Axolotl does not have CORS support for entry'."
+    },
+    "Breed Health Score": {
+      "url": "https://breedhealthscore.com/developers/",
+      "dns_resolved": true,
+      "http_status": null,
+      "final_url": "https://breedhealthscore.com/developers/",
+      "error": "TLS_HANDSHAKE_TIMEOUT",
+      "observed_fact": "DNS resolved (172.67.218.220, 104.21.45.206); TLS handshake timed out after 10s (curl exit 28)."
+    },
+    "Cat Facts": {
+      "url": "https://alexwohlbruck.github.io/cat-facts/",
+      "dns_resolved": true,
+      "http_status": 200,
+      "final_url": "https://alexwohlbruck.github.io/cat-facts/",
+      "error": null,
+      "observed_fact": "HTTP 200 OK; /docs/ documents public keyless /facts endpoint on https://cat-fact.herokuapp.com (manual login only for /users); GitHub Pages doc host sends ACAO: *."
+    }
+  }
+}

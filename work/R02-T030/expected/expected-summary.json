@@ -1,0 +1,12 @@
+{
+  "section_line_head": 212,
+  "section_line_pinned": 181,
+  "selected_lines_head": [215, 216, 217],
+  "selected_lines_pinned": [184, 185, 186],
+  "decisions": {
+    "Axolotl": "KEEP_NO_CHANGE",
+    "Breed Health Score": "HOLD_UNVERIFIED_TIMEOUT",
+    "Cat Facts": "KEEP_NO_CHANGE"
+  },
+  "catalogue_edit_needed": false
+}
