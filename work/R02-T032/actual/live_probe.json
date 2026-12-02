@@ -1,0 +1,68 @@
+{
+  "task": "R02-T032",
+  "section": "Food & Drink",
+  "section_line": 1380,
+  "source_rev": "working-tree",
+  "selected_entries": [
+    {
+      "name": "BaconMockup",
+      "line": 1383,
+      "original_url": "https://baconmockup.com/",
+      "final_url": "https://baconmockup.com/",
+      "classification": "DIRECT_OK",
+      "recommendation": "KEEP",
+      "observation_date": "2026-12-02",
+      "hop_count": 1,
+      "hops": [
+        {
+          "url": "https://baconmockup.com/",
+          "status": 200,
+          "location": null,
+          "error": null,
+          "title": "Home - baconmockupbaconmockup | Meaty Placeholder Images"
+        }
+      ],
+      "note": "Direct HTTP 200 with zero redirects."
+    },
+    {
+      "name": "CalorieNinjas",
+      "line": 1384,
+      "original_url": "https://calorieninjas.com/api",
+      "final_url": "https://calorieninjas.com/api",
+      "classification": "DIRECT_OK",
+      "recommendation": "KEEP",
+      "observation_date": "2026-12-02",
+      "hop_count": 1,
+      "hops": [
+        {
+          "url": "https://calorieninjas.com/api",
+          "status": 200,
+          "location": null,
+          "error": null,
+          "title": "API Documentation - CalorieNinjas"
+        }
+      ],
+      "note": "Direct HTTP 200 with zero redirects."
+    },
+    {
+      "name": "Chomp",
+      "line": 1385,
+      "original_url": "https://chompthis.com/api/",
+      "final_url": "https://chompthis.com/api/",
+      "classification": "DIRECT_OK",
+      "recommendation": "KEEP",
+      "observation_date": "2026-12-02",
+      "hop_count": 1,
+      "hops": [
+        {
+          "url": "https://chompthis.com/api/",
+          "status": 200,
+          "location": null,
+          "error": null,
+          "title": "Chomp Food &amp; Nutrition Database API \u2014 data on 850,000+ products"
+        }
+      ],
+      "note": "Direct HTTP 200 with zero redirects."
+    }
+  ]
+}

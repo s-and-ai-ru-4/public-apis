@@ -1,0 +1,9 @@
+test_fixture_cases (__main__.SelfTestSuite.test_fixture_cases) ... ok
+test_live_readme_contains_selected_entries (__main__.SelfTestSuite.test_live_readme_contains_selected_entries) ... ok
+test_local_loopback_transport (__main__.SelfTestSuite.test_local_loopback_transport) ... ok
+test_scoped_fixture_section_preserves_line_numbers (__main__.SelfTestSuite.test_scoped_fixture_section_preserves_line_numbers) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 4.701s
+
+OK

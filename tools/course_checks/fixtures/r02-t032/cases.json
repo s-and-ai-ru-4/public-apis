@@ -1,0 +1,126 @@
+{
+  "observation_date": "2026-12-03",
+  "max_hops": 5,
+  "cases": [
+    {
+      "id": "direct-200",
+      "name": "BaconMockup",
+      "line": 4,
+      "url": "https://baconmockup.com/",
+      "expected_classification": "DIRECT_OK",
+      "expected_final_url": "https://baconmockup.com/",
+      "expected_recommendation": "KEEP",
+      "responses": {
+        "https://baconmockup.com/": {
+          "status": 200,
+          "title": "Home - baconmockup"
+        }
+      }
+    },
+    {
+      "id": "permanent-301-to-200",
+      "name": "MovedResourceExample",
+      "line": 10,
+      "url": "https://old.example.org/food/api",
+      "expected_classification": "MOVED_RESOURCE",
+      "expected_final_url": "https://docs.example.org/food/api",
+      "expected_recommendation": "PROPOSE_UPDATE_AFTER_REVIEW",
+      "responses": {
+        "https://old.example.org/food/api": {
+          "status": 301,
+          "location": "https://docs.example.org/food/api"
+        },
+        "https://docs.example.org/food/api": {
+          "status": 200,
+          "title": "Official Food API Documentation"
+        }
+      }
+    },
+    {
+      "id": "temporary-302-to-200",
+      "name": "TempRedirectExample",
+      "line": 11,
+      "url": "https://temp.example.org/api",
+      "expected_classification": "TEMPORARY_REDIRECT",
+      "expected_final_url": "https://temp.example.org/v2/docs",
+      "expected_recommendation": "KEEP_MONITOR",
+      "responses": {
+        "https://temp.example.org/api": {
+          "status": 302,
+          "location": "/v2/docs"
+        },
+        "https://temp.example.org/v2/docs": {
+          "status": 200,
+          "title": "Temporary docs mirror"
+        }
+      }
+    },
+    {
+      "id": "redirect-loop",
+      "name": "LoopExample",
+      "line": 12,
+      "url": "https://loop.example.org/a",
+      "expected_classification": "REDIRECT_LOOP",
+      "expected_final_url": "https://loop.example.org/a",
+      "expected_recommendation": "HOLD_MANUAL_REVIEW",
+      "responses": {
+        "https://loop.example.org/a": {
+          "status": 301,
+          "location": "https://loop.example.org/b"
+        },
+        "https://loop.example.org/b": {
+          "status": 302,
+          "location": "https://loop.example.org/a"
+        }
+      }
+    },
+    {
+      "id": "timeout",
+      "name": "TimeoutExample",
+      "line": 13,
+      "url": "https://slow.example.org/api",
+      "expected_classification": "TRANSIENT_FAILURE",
+      "expected_final_url": "https://slow.example.org/api",
+      "expected_recommendation": "HOLD_DO_NOT_REMOVE",
+      "responses": {
+        "https://slow.example.org/api": {
+          "error": "TIMEOUT"
+        }
+      }
+    },
+    {
+      "id": "transient-503",
+      "name": "TransientServerError",
+      "line": 14,
+      "url": "https://busy.example.org/api",
+      "expected_classification": "TRANSIENT_FAILURE",
+      "expected_final_url": "https://busy.example.org/api",
+      "expected_recommendation": "HOLD_DO_NOT_REMOVE",
+      "responses": {
+        "https://busy.example.org/api": {
+          "status": 503,
+          "title": "Service Temporarily Unavailable"
+        }
+      }
+    },
+    {
+      "id": "login-wall-redirect",
+      "name": "LoginWallExample",
+      "line": 15,
+      "url": "https://portal.example.org/api-docs",
+      "expected_classification": "LOGIN_WALL",
+      "expected_final_url": "https://portal.example.org/login?next=/api-docs",
+      "expected_recommendation": "HOLD_MANUAL_REVIEW",
+      "responses": {
+        "https://portal.example.org/api-docs": {
+          "status": 302,
+          "location": "https://portal.example.org/login?next=/api-docs"
+        },
+        "https://portal.example.org/login?next=/api-docs": {
+          "status": 200,
+          "title": "Sign in to Portal"
+        }
+      }
+    }
+  ]
+}
