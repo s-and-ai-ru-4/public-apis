@@ -1,0 +1,10 @@
+test_credential_leak_rejected (__main__.SelfTestSuite.test_credential_leak_rejected) ... ok
+test_missing_citation_rejected (__main__.SelfTestSuite.test_missing_citation_rejected) ... ok
+test_offline_access_cases_pass_policy (__main__.SelfTestSuite.test_offline_access_cases_pass_policy) ... ok
+test_real_readme_selected_entries (__main__.SelfTestSuite.test_real_readme_selected_entries) ... ok
+test_unavailable_resource_must_be_unverified_not_free_or_broken (__main__.SelfTestSuite.test_unavailable_resource_must_be_unverified_not_free_or_broken) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.001s
+
+OK

@@ -1,0 +1,64 @@
+{
+  "observation_date": "2026-12-03",
+  "entries": [
+    {
+      "name": "AgentPay Doc Tools",
+      "line": 4,
+      "status": "VERIFIED",
+      "auth_observed": "No (pay-per-request via x402 v2 or optional prepaid trial key)",
+      "registration_required": false,
+      "payment_model": "Pay-per-call in USDC on Base/Algorand via x402 ($0.005-$0.01/call); free $0.05 trial credit available via GET /credits/trial",
+      "environment": "Standard HTTP client or x402-compatible client; MCP endpoint also provided",
+      "evidence_urls": [
+        "https://agentpay-tools.agentpay-apis.workers.dev",
+        "https://agentpay-tools.agentpay-apis.workers.dev/llms.txt"
+      ],
+      "observed_summary": "Docs and llms.txt confirm no signup required and x402 payment headers (402 PAYMENT-REQUIRED / PAYMENT-SIGNATURE); Access-Control-Allow-Origin: * observed.",
+      "readme_recommendation": "KEEP_AS_IS"
+    },
+    {
+      "name": "Airtable",
+      "line": 5,
+      "status": "VERIFIED",
+      "auth_observed": "apiKey (Personal Access Token Bearer header) or OAuth 2.0",
+      "registration_required": true,
+      "payment_model": "Airtable account required; free plan includes Web API access with rate/record limits",
+      "environment": "Web docs portal requires modern browser JS; HTTP REST API accepts Authorization: Bearer <PAT>",
+      "evidence_urls": [
+        "https://airtable.com/developers/web/api/introduction",
+        "https://airtable.com/create/tokens"
+      ],
+      "observed_summary": "https://airtable.com/api redirects (301) to https://airtable.com/developers/web; official Airtable docs specify Personal Access Tokens (replacing deprecated legacy API keys) and OAuth 2.0.",
+      "readme_recommendation": "KEEP_AS_IS"
+    },
+    {
+      "name": "Api2Convert",
+      "line": 6,
+      "status": "VERIFIED",
+      "auth_observed": "apiKey (x-api2convert-api-key header)",
+      "registration_required": true,
+      "payment_model": "Credit-based paid packages or monthly subscriptions",
+      "environment": "REST API at https://api.api2convert.com/v2/jobs; OpenAPI 3.1 / Swagger 2.0 specs",
+      "evidence_urls": [
+        "https://www.api2convert.com/documentation",
+        "https://www.api2convert.com/pricing"
+      ],
+      "observed_summary": "Official documentation requires x-api2convert-api-key header; pricing page documents one-time credit packages and monthly subscriptions.",
+      "readme_recommendation": "KEEP_AS_IS"
+    },
+    {
+      "name": "Unavailable Docs",
+      "line": 7,
+      "status": "UNVERIFIED",
+      "auth_observed": "UNVERIFIED",
+      "registration_required": null,
+      "payment_model": "UNVERIFIED (HTTP timeout during automated check)",
+      "environment": "UNVERIFIED",
+      "evidence_urls": [
+        "https://unreachable.example.org/docs"
+      ],
+      "observed_summary": "Automated probe timed out; labelled UNVERIFIED rather than free or broken.",
+      "readme_recommendation": "HOLD_DO_NOT_REMOVE"
+    }
+  ]
+}

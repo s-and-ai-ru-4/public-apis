@@ -1,0 +1,91 @@
+{
+  "task": "R02-T029",
+  "section": "Documents & Productivity",
+  "section_line": 1038,
+  "source_rev": "working-tree",
+  "observed_at": "2026-12-02T23:17:46.195854+00:00",
+  "audit_errors": [],
+  "selected_entries": [
+    {
+      "name": "AgentPay Doc Tools",
+      "line": 4,
+      "status": "VERIFIED",
+      "auth_observed": "No (pay-per-request via x402 v2 or optional prepaid trial key)",
+      "registration_required": false,
+      "payment_model": "Pay-per-call in USDC on Base/Algorand via x402 ($0.005-$0.01/call); free $0.05 trial credit available via GET /credits/trial",
+      "environment": "Standard HTTP client or x402-compatible client; MCP endpoint also provided",
+      "evidence_urls": [
+        "https://agentpay-tools.agentpay-apis.workers.dev",
+        "https://agentpay-tools.agentpay-apis.workers.dev/llms.txt"
+      ],
+      "observed_summary": "Docs and llms.txt confirm no signup required and x402 payment headers (402 PAYMENT-REQUIRED / PAYMENT-SIGNATURE); Access-Control-Allow-Origin: * observed.",
+      "readme_recommendation": "KEEP_AS_IS",
+      "readme_line": 1041,
+      "readme_url": "https://agentpay-tools.agentpay-apis.workers.dev",
+      "readme_auth": "No",
+      "readme_https": "Yes",
+      "readme_cors": "Yes",
+      "live_probe": {
+        "status": 200,
+        "final_url": "https://agentpay-tools.agentpay-apis.workers.dev",
+        "acao": "*",
+        "classification": "VERIFIED",
+        "snippet": "Doc Tools body{font:15px/1.55 system-ui,sans-serif;max-width:900px;margin:40px auto;padding:0 20px;color:#1a1a1a}h1{font-size:26px}h2{margin-top:32px}table{border-collapse:collapse;width:100%}th{text-align:left;font-weight:600;font-size:13px;color:#555}td,th{border-top:1px solid #e5e5e5;padding:8px "
+      }
+    },
+    {
+      "name": "Airtable",
+      "line": 5,
+      "status": "VERIFIED",
+      "auth_observed": "apiKey (Personal Access Token Bearer header) or OAuth 2.0",
+      "registration_required": true,
+      "payment_model": "Airtable account required; free plan includes Web API access with rate/record limits",
+      "environment": "Web docs portal requires modern browser JS; HTTP REST API accepts Authorization: Bearer <PAT>",
+      "evidence_urls": [
+        "https://airtable.com/developers/web/api/introduction",
+        "https://airtable.com/create/tokens"
+      ],
+      "observed_summary": "https://airtable.com/api redirects (301) to https://airtable.com/developers/web; official Airtable docs specify Personal Access Tokens (replacing deprecated legacy API keys) and OAuth 2.0.",
+      "readme_recommendation": "KEEP_AS_IS",
+      "readme_line": 1043,
+      "readme_url": "https://airtable.com/api",
+      "readme_auth": "apiKey",
+      "readme_https": "Yes",
+      "readme_cors": "Unknown",
+      "live_probe": {
+        "status": 200,
+        "final_url": "https://airtable.com/developers/web",
+        "acao": null,
+        "classification": "VERIFIED",
+        "snippet": "Airtable Web API (function () { // HTMLDialogElement shipped in Chrome 37, Edge 79, Firefox 98, and Safari 15.4. // Our supported floor (https://support.airtable.com//docs/what-are-the-technical-requirements-for-using-airtable, go/browser-support) includes Firefox 78 and Safari 12.1, which // pre-da"
+      }
+    },
+    {
+      "name": "Api2Convert",
+      "line": 6,
+      "status": "VERIFIED",
+      "auth_observed": "apiKey (x-api2convert-api-key header)",
+      "registration_required": true,
+      "payment_model": "Credit-based paid packages or monthly subscriptions",
+      "environment": "REST API at https://api.api2convert.com/v2/jobs; OpenAPI 3.1 / Swagger 2.0 specs",
+      "evidence_urls": [
+        "https://www.api2convert.com/documentation",
+        "https://www.api2convert.com/pricing"
+      ],
+      "observed_summary": "Official documentation requires x-api2convert-api-key header; pricing page documents one-time credit packages and monthly subscriptions.",
+      "readme_recommendation": "KEEP_AS_IS",
+      "readme_line": 1044,
+      "readme_url": "https://www.api2convert.com/",
+      "readme_auth": "apiKey",
+      "readme_https": "Yes",
+      "readme_cors": "Unknown",
+      "live_probe": {
+        "status": 200,
+        "final_url": "https://www.api2convert.com/",
+        "acao": null,
+        "classification": "VERIFIED",
+        "snippet": "try { (function (w) { var h = w.location.hash, kept = [], found = null; if (!h || !/gdrive_files/i.test(h)) { return; } h.substring(1).split('&').forEach(function (part) { var eq = part.indexOf('='); if (eq > 0 && part.substring(0, eq).trim().toLowerCase() === 'gdrive_files') { found = part.substrin"
+      }
+    }
+  ]
+}
