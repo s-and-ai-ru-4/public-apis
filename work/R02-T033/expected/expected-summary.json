@@ -1,0 +1,12 @@
+{
+  "fixture_exact_duplicate_lines": [4, 6],
+  "fixture_normalized_duplicate_lines": [4, 5, 6],
+  "fixture_distinct_same_host_hosts": ["api.example.org", "docs.example.org"],
+  "fixture_proposed_deletions_count_with_manual_review": 1,
+  "fixture_proposed_deletions_count_without_manual_review": 0,
+  "readme_selected_statuses": {
+    "AirNow": "UNIQUE",
+    "BreezoMeter Pollen": "UNIQUE",
+    "Calendrier Tempo": "UNIQUE"
+  }
+}

@@ -1,0 +1,9 @@
+test_exact_and_conservative_normalization_fixture (__main__.SelfTestSuite.test_exact_and_conservative_normalization_fixture) ... ok
+test_query_and_fragment_normalization_preserved (__main__.SelfTestSuite.test_query_and_fragment_normalization_preserved) ... ok
+test_real_readme_environment_has_selected_entries (__main__.SelfTestSuite.test_real_readme_environment_has_selected_entries) ... ok
+test_unreviewed_duplicate_never_auto_proposed_for_deletion (__main__.SelfTestSuite.test_unreviewed_duplicate_never_auto_proposed_for_deletion) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.001s
+
+OK

@@ -1,0 +1,14 @@
+{
+  "reviewed_pairs": [
+    {
+      "pair": [
+        "https://docs.airnowapi.org/",
+        "https://docs.airnowapi.org/"
+      ],
+      "lines": [4, 6],
+      "decision": "KEEP_FIRST_PROPOSE_DELETE_SECOND",
+      "reviewer": "Saksham Kumar (2601010311)",
+      "rationale": "Exact duplicate URL pointing to the same AirNow API documentation."
+    }
+  ]
+}

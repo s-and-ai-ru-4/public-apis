@@ -1,0 +1,39 @@
+{
+  "task": "R02-T033",
+  "section": "Environment",
+  "section_line": 1198,
+  "source_rev": "working-tree",
+  "total_section_entries": 36,
+  "selected_entries": [
+    {
+      "line": 1201,
+      "name": "AirNow",
+      "url": "https://docs.airnowapi.org/",
+      "normalized_url": "https://docs.airnowapi.org/",
+      "duplicate_matches_in_section": [],
+      "status": "UNIQUE"
+    },
+    {
+      "line": 1202,
+      "name": "BreezoMeter Pollen",
+      "url": "https://docs.breezometer.com/api-documentation/pollen-api/v2/",
+      "normalized_url": "https://docs.breezometer.com/api-documentation/pollen-api/v2",
+      "duplicate_matches_in_section": [],
+      "status": "UNIQUE"
+    },
+    {
+      "line": 1203,
+      "name": "Calendrier Tempo",
+      "url": "https://www.calendrier-tempo.fr/api-tempo",
+      "normalized_url": "https://www.calendrier-tempo.fr/api-tempo",
+      "duplicate_matches_in_section": [],
+      "status": "UNIQUE"
+    }
+  ],
+  "section_analysis": {
+    "exact_duplicate_groups": [],
+    "normalized_duplicate_groups": [],
+    "distinct_same_host_pairs": [],
+    "proposed_deletions": []
+  }
+}
